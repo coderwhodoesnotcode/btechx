@@ -330,14 +330,15 @@ export default function NewConnectionForm() {
                       <label className="block font-semibold">Subscription Plan *</label>
                       <select {...field} className={selectStyle}>
                         <option value="">Select a plan</option>
-                        <option value="Rs. 22000 For Packages 6Mbps upto 16Mbps">
+                        <option value="Rs. 25000 For Packages 6Mbps upto 16Mbps">
                           Rs. 25,000 for 6 to 16 Mbps
                         </option>
-                        <option value="Rs. 35000 For Packages 20Mbps upto 50Mbps">
+                        <option value="Rs. 40000 For Packages 20Mbps upto 50Mbps">
                           Rs. 40,000 for 20 to 50 Mbps
                         </option>
-                        <option value="FTTH">FTTH</option>
-                        
+                        <option value="Rs. 5000 For FTTH">
+                          Rs. 5,000 for FTTH
+                        </option>
                       </select>
                       {fieldState.error && (
                         <p className="text-sm text-destructive">{fieldState.error.message}</p>
