@@ -331,10 +331,10 @@ export default function NewConnectionForm() {
                       <select {...field} className={selectStyle}>
                         <option value="">Select a plan</option>
                         <option value="Rs. 22000 For Packages 6Mbps upto 16Mbps">
-                          Rs. 22,000 for 6 to 16 Mbps
+                          Rs. 25,000 for 6 to 16 Mbps
                         </option>
                         <option value="Rs. 35000 For Packages 20Mbps upto 50Mbps">
-                          Rs. 38,000 for 20 to 50 Mbps
+                          Rs. 40,000 for 20 to 50 Mbps
                         </option>
                         <option value="FTTH">FTTH</option>
                         
