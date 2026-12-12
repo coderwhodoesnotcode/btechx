@@ -339,6 +339,9 @@ export default function NewConnectionForm() {
                         <option value="Rs. 5000 For FTTH">
                           Rs. 5,000 for FTTH
                         </option>
+                        <option value="Own Equipment">
+                          I have my own equipment
+                        </option>
                       </select>
                       {fieldState.error && (
                         <p className="text-sm text-destructive">{fieldState.error.message}</p>
